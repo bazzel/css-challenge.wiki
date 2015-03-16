@@ -7,3 +7,4 @@ If your project is not listed, feel free to add it.
 * [[https://github.com/lucian-kabisa/css-challenge]]
 * [[https://github.com/svoerman/csschallenge]]
 * [[https://github.com/JeroenKnoops/css-challenge]]
+* [[https://github.com/Hacklor/css-challenge]]
